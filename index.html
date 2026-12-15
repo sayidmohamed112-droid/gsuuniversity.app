@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GSU University Management System">
+  <title>GSU University | Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard"><span class="logo">G<span>SU</span></span><span><b>GSU UNIVERSITY</b><small>MANAGEMENT SYSTEM</small></span></a>
+    <p class="nav-label">MAIN MENU</p>
+    <nav>
+      <a class="active" href="#dashboard">▦ &nbsp; Dashboard</a>
+      <a href="#students">♙ &nbsp; Students <em>24</em></a>
+      <a href="#admissions">✚ &nbsp; Admissions</a>
+      <a href="#departments">▤ &nbsp; Departments</a>
+      <a href="#courses">▣ &nbsp; Courses</a>
+      <a href="#lecturers">♧ &nbsp; Lecturers</a>
+      <a href="#timetable">◷ &nbsp; Timetable</a>
+      <a href="#attendance">☑️ &nbsp; Attendance</a>
+      <a href="#exams">✎ &nbsp; Exams & Results</a>
+      <a href="#finance">＄ &nbsp; Finance & Fees</a>
+      <a href="#library">▥ &nbsp; Library</a>
+      <a href="#hostel">⌂ &nbsp; Hostel</a>
+      <a href="#transport">▰ &nbsp; Transport</a>
+      <a href="#reports">▧ &nbsp; Reports</a>
+    </nav>
+    <p class="nav-label">MANAGEMENT</p>
+    <nav><a href="#staff">♧ &nbsp; Staff Management</a><a href="#settings">⚙️ &nbsp; Settings</a><a href="#help">? &nbsp; Help & Support</a></nav>
+    <div class="support"><b>✦ Need help?</b><p>Contact the university system support team.</p><a href="#help">Get support →</a></div>
+    <div class="side-user"><span class="avatar">AM</span><span><b>System Admin</b><small>Administrator</small></span><i>•••</i></div>
+  </aside>
+
+  <main class="main" id="dashboard">
+    <header class="topbar">
+      <label for="menu-toggle" class="mobile-menu">☰</label>
+      <div class="crumb">GSU UNIVERSITY <span>/</span> <b>Dashboard</b></div>
+      <div class="top-right"><span class="year">Academic Year <b>2026 / 2027</b></span><a class="notification" href="#notifications">♧<i></i></a><span class="avatar">AM</span><span class="admin"><b>Admin</b><small>System Administrator</small></span></div>
+    </header>
+
+    <section class="welcome">
+      <div><p class="eyebrow">UNIVERSITY MANAGEMENT PORTAL</p><h1>Welcome back, Admin <span>✦</span></h1><p class="muted">Here is an overview of what is happening at GSU University.</p></div>
+      <div class="actions"><a class="btn light" href="#reports">↓ Export Report</a><a class="btn primary" href="#admissions">＋ Add Student</a></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat"><div class="stat-head">Total Students <span class="ico blue">♙</span></div><strong>4,825</strong><small><b class="up">↑ 8.4%</b> from last semester</small><div class="progress"><i style="width:82%"></i></div></article>
+      <article class="stat"><div class="stat-head">Lecturers <span class="ico purple">♧</span></div><strong>186</strong><small><b class="up">↑ 4.2%</b> active teaching staff</small><div class="progress purple"><i style="width:64%"></i></div></article>
+      <article class="stat"><div class="stat-head">Departments <span class="ico orange">▤</span></div><strong>12</strong><small><b>12 departments</b> registered</small><div class="progress orange"><i style="width:72%"></i></div></article>
+      <article class="stat"><div class="stat-head">Fee Collection <span class="ico green">$</span></div><strong>$84,250</strong><small><b class="up">↑ 12.8%</b> this semester</small><div class="progress green"><i style="width:76%"></i></div></article>
+    </section>
+
+    <section class="two-col">
+      <article class="panel">
+        <div class="panel-title"><div><h2>Student Enrollment</h2><p class="muted">Enrollment overview by year</p></div><a href="#reports">View report →</a></div>
+        <div class="chart-total"><b>4,825</b><span class="up">↑ 8.4%</span><small>Students enrolled</small></div>
+        <div class="chart"><div class="y-axis"><span>5k</span><span>4k</span><span>3k</span><span>2k</span><span>1k</span></div><div class="chart-main"><div class="lines"><i></i><i></i><i></i><i></i><i></i></div><div class="bars"><div><i style="height:42%"></i><small>2023</small></div><div><i style="height:54%"></i><small>2024</small></div><div><i style="height:66%"></i><small>2025</small></div><div class="current"><i style="height:83%"></i><small>2026</small></div></div></div></div>
+        <div class="chart-foot"><span>● Registered students</span><span>Academic year 2026/27</span></div>
+      </article>
+      <article class="panel">
+        <div class="panel-title"><div><h2>Students by Faculty</h2><p class="muted">Student distribution</p></div><a href="#departments">Details →</a></div>
+        <div class="donut-wrap"><div class="donut"><div><b>4,825</b><small>Total students</small></div></div></div>
+        <div class="legend">
+          <div><i class="d-blue"></i><span>Business & Economics</span><b>1,420</b></div>
+          <div><i class="d-purple"></i><span>Computer Science</span><b>1,180</b></div>
+          <div><i class="d-orange"></i><span>Health Sciences</span><b>960</b></div>
+          <div><i class="d-green"></i><span>Education & Others</span><b>1,265</b></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel table-panel" id="students">
+      <div class="panel-title table-title"><div><h2>Recent Student Registrations</h2><p class="muted">Latest students registered in the university</p></div><div class="actions"><a class="btn light small" href="#students">View all students</a><a class="btn primary small" href="#admissions">＋ Register student</a></div></div>
+      <div class="table-scroll"><table><thead><tr><th>STUDENT</th><th>STUDENT ID</th><th>FACULTY</th><th>PROGRAM</th><th>YEAR</th><th>STATUS</th></tr></thead><tbody>
+        <tr><td><b class="person"><span class="avatar a1">AM</span>Ahmed Mohamed</b></td><td>GSU-2026-001</td><td>Computing</td><td>Computer Science</td><td>Year 1</td><td><label class="status active">Active</label></td></tr>
+        <tr><td><b class="person"><span class="avatar a2">FS</span>Fatima Said</b></td><td>GSU-2026-002</td><td>Business</td><td>Business Administration</td><td>Year 2</td><td><label class="status active">Active</label></td></tr>
+        <tr><td><b class="person"><span class="avatar a3">HA</span>Hassan Ali</b></td><td>GSU-2026-003</td><td>Health</td><td>Public Health</td><td>Year 1</td><td><label class="status pending">Pending</label></td></tr>
+        <tr><td><b class="person"><span class="avatar a4">AY</span>Amina Yusuf</b></td><td>GSU-2026-004</td><td>Education</td><td>Education</td><td>Year 3</td><td><label class="status active">Active</label></td></tr>
+      </tbody></table></div>
+      <a class="view-more" href="#students">View all registrations →</a>
+    </section>
+
+    <section class="two-col lower">
+      <article class="panel" id="admissions">
+        <div class="panel-title"><div><h2>Admissions Overview</h2><p class="muted">Application status for this intake</p></div><a href="#admissions">Manage →</a></div>
+        <div class="total-apps"><b>642</b><span>Applications received</span></div>
+        <div class="admission"><div><span>Approved</span><b>386</b></div><div class="track"><i class="approved" style="width:60%"></i></div></div>
+        <div class="admission"><div><span>Under review</span><b>174</b></div><div class="track"><i class="review" style="width:27%"></i></div></div>
+        <div class="admission"><div><span>Rejected</span><b>82</b></div><div class="track"><i class="rejected" style="width:13%"></i></div></div>
+      </article>
+      <article class="panel" id="timetable">
+        <div class="panel-title"><div><h2>Today's Schedule</h2><p class="muted">Important university activities</p></div><a href="#timetable">Full timetable →</a></div>
+        <div class="schedule">
+          <div><time>08:00<small>AM</small></time><i class="line blue-line"></i><span><b>Morning Lectures</b><small>All faculties · Lecture halls</small></span></div>
+          <div><time>10:30<small>AM</small></time><i class="line purple-line"></i><span><b>Faculty Meeting</b><small>Academic staff · Conference room</small></span></div>
+          <div><time>02:00<small>PM</small></time><i class="line orange-line"></i><span><b>Admissions Review</b><small>Admissions office · Room 04</small></span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="modules">
+      <a href="#departments" id="departments"><i class="mi blue">▤</i><span><b>Departments</b><small>Faculties and departments</small></span>→</a>
+      <a href="#courses" id="courses"><i class="mi purple">▣</i><span><b>Courses</b><small>Subjects and curriculum</small></span>→</a>
+      <a href="#lecturers" id="lecturers"><i class="mi orange">♧</i><span><b>Lecturers</b><small>Academic staff and assignments</small></span>→</a>
+      <a href="#attendance" id="attendance"><i class="mi green">☑️</i><span><b>Attendance</b><small>Student attendance records</small></span>→</a>
+      <a href="#exams" id="exams"><i class="mi red">✎</i><span><b>Exams & Results</b><small>Exam schedules and grades</small></span>→</a>
+      <a href="#finance" id="finance"><i class="mi teal">$</i><span><b>Finance & Fees</b><small>Invoices and payments</small></span>→</a>
+      <a href="#library" id="library"><i class="mi blue">▥</i><span><b>Library</b><small>Books, borrowing and returns</small></span>→</a>
+      <a href="#hostel" id="hostel"><i class="mi purple">⌂</i><span><b>Hostel Management</b><small>Rooms and accommodation</small></span>→</a>
+      <a href="#transport" id="transport"><i class="mi orange">▰</i><span><b>Transport</b><small>Vehicles and routes</small></span>→</a>
+      <a href="#staff" id="staff"><i class="mi green">♧</i><span><b>Staff Management</b><small>Employees and payroll</small></span>→</a>
+      <a href="#reports" id="reports"><i class="mi red">▧</i><span><b>Reports & Analytics</b><small>Academic and financial reports</small></span>→</a>
+      <a href="#settings" id="settings"><i class="mi teal">⚙️</i><span><b>System Settings</b><small>University portal settings</small></span>→</a>
+    </section>
+
+    <section class="panel registration" id="help">
+      <div class="panel-title"><div><h2>Quick Student Registration</h2><p class="muted">Sample form for adding a new student</p></div><span class="tag">ADMISSIONS</span></div>
+      <form class="form" action="#" method="get">
+        <label>Student full name<input type="text" placeholder="Enter full name" required></label>
+        <label>Email address<input type="email" placeholder="student@example.com"></label>
+        <label>Phone number<input type="tel" placeholder="+252 6X XXX XXXX"></label>
+        <label>Faculty<select required><option value="">Select faculty</option><option>Faculty of Computing</option><option>Faculty of Business</option><option>Faculty of Health Sciences</option><option>Faculty of Education</option></select></label>
+        <label>Study program<input type="text" placeholder="Enter study program"></label>
+        <label>Academic year<select><option>2026 / 2027</option><option>2025 / 2026</option></select></label>
+        <button class="btn primary" type="submit">Submit Registration</button>
+      </form>
+      <p class="note">Demo interface: saving student records requires JavaScript and a connected backend/database.</p>
+    </section>
+    <footer><span>© 2026 GSU UNIVERSITY. All rights reserved.</span><span>University Management System · Version 1.0</span></footer>
+  </main>
+</div>
+</body>
+</html>
